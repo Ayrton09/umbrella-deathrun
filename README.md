@@ -27,7 +27,6 @@ Deathrun for Counter-Strike: Source: one random terrorist every round, the rest 
 
 - SourceMod 1.12 or newer.
 - Counter-Strike: Source.
-- Only the extensions that come with SourceMod (`sdktools`, `cstrike`).
 
 ## Installation
 
